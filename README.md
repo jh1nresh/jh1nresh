@@ -10,7 +10,7 @@
 
 I work across native iOS, full-stack TypeScript, Solidity, and Solana. My focus is making agents useful in real workflows through clear permissions, inspectable receipts, deterministic checks, and safe failure when evidence is incomplete.
 
-Based in Irvine, California. Originally from Taiwan. This is the active continuation of the public work previously maintained under `JhiNResH`.
+Originally from Taiwan. This is the active continuation of the public work previously maintained under `JhiNResH`.
 
 ---
 
@@ -19,7 +19,7 @@ Based in Irvine, California. Originally from Taiwan. This is the active continua
 <img width="200" align="right" alt="Coding Cat" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" />
 
 - 🎯 **Focus Areas:** Consumer AI / Agent Infrastructure / Onchain Trust / Proof-Gated Settlement
-- 🛠️ **Current Work:** Shipping SAV-E and building verifiable commerce and reputation systems.
+- 🛠️ **Current Work:** Founder of [Savvy](https://savvy.jeezlabs.io) (private place-memory iOS app) · Co-founder of [JeezLabs](https://www.jeezlabs.io).
 - 🌱 **Engineering:** SwiftUI / TypeScript / Solidity / Rust / Python
 - 🧭 **Operating Principle:** Model output remains a proposal until tests, logs, code, or user evidence verifies it.
 - 👯 **Collaboration:** Open to agent infrastructure, consumer AI, smart-contract, and early-stage product engineering work.

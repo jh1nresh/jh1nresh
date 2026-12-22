@@ -8,9 +8,7 @@ on:
     paths-ignore:
       - "profile-3d-contrib/**"
       - "profile-snake/**"
-      - "profile-languages/**"
       - "profile-telemetry/**"
-      - "profile-pixel-wall/**"
   workflow_dispatch:
 
 permissions:

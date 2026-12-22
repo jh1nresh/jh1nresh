@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="176" viewBox="0 0 760 176" role="img" aria-label="jh1nresh telemetry card">
+  <rect x="0.5" y="0.5" width="759" height="175" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <path d="M1,10 Q1,1 10,1 L750,1 Q759,1 759,10 L759,34 L1,34 Z" fill="#f6f8fa"/>
+  <line x1="1" y1="34" x2="759" y2="34" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="20" cy="17.5" r="4.5" fill="#1a7f37"/>
+  <text x="34" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#1f2328">jh1nresh://telemetry</text>
+  <text x="738" y="21.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">UTC+8 · auto-synced daily</text>
+
+  <text x="24" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">SHIPPING</text>
+  <text x="24" y="85" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328">Savvy iOS + Web</text>
+  <text x="24" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da">savvy.jeezlabs.io</text>
+
+  <line x1="254" y1="48" x2="254" y2="112" stroke="#d0d7de" stroke-width="1"/>
+  <text x="274" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">12M CONTRIBUTIONS</text>
+  <text x="274" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#1f2328">4749</text>
+  <text x="274" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">across 67 indexed repos</text>
+
+  <line x1="510" y1="48" x2="510" y2="112" stroke="#d0d7de" stroke-width="1"/>
+  <text x="530" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">OPERATING RULE</text>
+  <text x="530" y="85" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328">Proof-Gated</text>
+  <text x="530" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">tests &amp; receipts first</text>
+
+  <rect x="24.0" y="128" width="321.0" height="8" rx="4" fill="#3178c6"/>
+  <rect x="348.0" y="128" width="216.3" height="8" rx="4" fill="#F05138"/>
+  <rect x="567.3" y="128" width="70.7" height="8" rx="4" fill="#e34c26"/>
+  <rect x="641.0" y="128" width="59.8" height="8" rx="4" fill="#3572A5"/>
+  <rect x="703.8" y="128" width="15.4" height="8" rx="4" fill="#f1e05a"/>
+  <rect x="722.2" y="128" width="13.8" height="8" rx="4" fill="#444444"/>
+  <text x="24" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">TypeScript 46% · Swift 31% · HTML 10% · Python 9%</text>
+</svg>

@@ -12,6 +12,18 @@ I work across native iOS, full-stack TypeScript, Solidity, and Solana. My focus 
 
 Originally from Taiwan. This is the active continuation of the public work previously maintained under `JhiNResH`.
 
+```bash
+npx github:jh1nresh/jh1nresh
+```
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-telemetry/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-telemetry/telemetry-light.svg" />
+    <img alt="jh1nresh telemetry card" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-telemetry/telemetry-dark.svg" />
+  </picture>
+</p>
+
 ---
 
 ### ⚡ About Me
@@ -38,6 +50,30 @@ Originally from Taiwan. This is the active continuation of the public work previ
 
 ---
 
+### 📡 Live Shipping Feed
+
+<!-- LIVE-FEED:START -->
+**Latest Savvy Guides (`savvy.jeezlabs.io`)**
+- [IG 收藏餐廳怎麼整理成地圖？保留原始貼文與分店教學](https://savvy.jeezlabs.io/zh-tw/guides/instagram-restaurants-to-map)
+- [Google Maps 收藏清單怎麼匯出、去重與整理？Takeout JSON／KML 教學](https://savvy.jeezlabs.io/zh-tw/guides/import-google-maps-saves)
+- [從收藏地點整理下次想去的清單](https://savvy.jeezlabs.io/zh-tw/guides/plan-from-saved-places)
+
+**Recent Public Repos:** [`SAV-E-landing`](https://github.com/jh1nresh/SAV-E-landing) (2026-12-22) · [`Savvy`](https://github.com/jh1nresh/Savvy) (2026-12-21) · [`jeezlabs`](https://github.com/jh1nresh/jeezlabs) (2026-12-16) · [`kindred-predict`](https://github.com/jh1nresh/kindred-predict) (2026-12-14)
+<!-- LIVE-FEED:END -->
+
+---
+
+### 🧭 Operating Loop
+
+```mermaid
+flowchart LR
+  A["Proposal (Model / Social Clue)"] --> B["Deterministic Gate (Tests / Rubric)"]
+  B --> C["User Confirmation"]
+  C --> D["Verified Receipt / Map Stamp"]
+```
+
+---
+
 ### 🐍 Contribution Snake
 
 <p align="center">
@@ -57,6 +93,30 @@ Originally from Taiwan. This is the active continuation of the public work previ
     <img width="420" alt="GitHub language distribution chart" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg" />
   </picture>
 </p>
+
+### 🎨 Community Pixel Wall
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-pixel-wall/wall-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-pixel-wall/wall-light.svg" />
+    <img alt="Community 12x6 pixel wall" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-pixel-wall/wall-dark.svg" />
+  </picture>
+</p>
+
+<details>
+<summary>Click to paint a pixel (opens a pre-filled GitHub Issue — auto-updates in ~15s)</summary>
+
+Pick a color below, edit `x,y` (`x`: `0..11`, `y`: `0..5`) in the Issue title if you want a different cell, and click **Submit new issue**:
+
+- [Paint `cyan` at (4, 2)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:4,2,cyan&body=Click+Submit+to+paint+this+pixel+cyan.)
+- [Paint `coral` at (8, 3)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:8,3,coral&body=Click+Submit+to+paint+this+pixel+coral.)
+- [Paint `emerald` at (6, 4)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:6,4,emerald&body=Click+Submit+to+paint+this+pixel+emerald.)
+- [Paint `amber` at (3, 3)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:3,3,amber&body=Click+Submit+to+paint+this+pixel+amber.)
+- [Paint `violet` at (11, 2)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:11,2,violet&body=Click+Submit+to+paint+this+pixel+violet.)
+- [Clear a pixel (`pixel:4,2,clear`)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:4,2,clear&body=Click+Submit+to+clear+this+pixel.)
+
+</details>
 
 ---
 

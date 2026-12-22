@@ -48,12 +48,14 @@ Originally from Taiwan. This is the active continuation of the public work previ
   </picture>
 </p>
 
-### 🌌 GitHub 3D Contributions
-
-This visualization is refreshed daily by GitHub Actions from the public contribution activity for this profile.
+### 📊 Language Distribution
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub 3D contribution visualization" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-languages/languages-light.svg" />
+    <img width="420" alt="GitHub language distribution chart" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg" />
+  </picture>
 </p>
 
 ---

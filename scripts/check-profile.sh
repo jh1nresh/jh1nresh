@@ -9,7 +9,7 @@ fail() {
   exit 1
 }
 
-for file in README.md SETUP.md AGENTS.md .github/workflows/metrics.yml; do
+for file in README.md SETUP.md AGENTS.md .github/workflows/metrics.yml scripts/extract-language-donut.py; do
   [[ -f "$file" ]] || fail "missing $file"
 done
 
@@ -19,7 +19,7 @@ fi
 
 grep -Eq 'cron: "17 3 \* \* \*"' .github/workflows/metrics.yml || fail "3D contribution workflow must run once daily away from the top-of-hour load spike"
 grep -Eq 'USERNAME: \$\{\{ github\.repository_owner \}\}' .github/workflows/metrics.yml || fail "3D contribution workflow must use the current repository owner"
-grep -Eq 'git add -- profile-3d-contrib profile-snake' .github/workflows/metrics.yml || fail "metrics workflow must stage only its generated directories"
+grep -Eq 'git add -- profile-3d-contrib profile-snake profile-languages' .github/workflows/metrics.yml || fail "metrics workflow must stage only its generated directories"
 grep -Eq '^[[:space:]]+ref: main$' .github/workflows/metrics.yml || fail "3D contribution workflow must check out main"
 grep -Eq 'git pull --rebase origin main' .github/workflows/metrics.yml || fail "3D contribution workflow must rebase onto main"
 grep -Eq 'gh pr create.*' .github/workflows/metrics.yml || fail "3D contribution workflow must publish generated assets through a pull request"
@@ -29,7 +29,8 @@ grep -Eq 'gh pr merge.*--auto.*--squash' .github/workflows/metrics.yml || fail "
 if grep -Eq 'git push origin HEAD:main' .github/workflows/metrics.yml; then
   fail "3D contribution workflow must not bypass the main pull request rule"
 fi
-grep -Fq 'jh1nresh/jh1nresh/main/profile-3d-contrib/profile-night-rainbow.svg' README.md || fail "README must load the 3D contribution visualization from main"
+grep -Fq 'jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg' README.md || fail "README must load the dark language distribution chart from main"
+grep -Fq 'jh1nresh/jh1nresh/main/profile-languages/languages-light.svg' README.md || fail "README must load the light language distribution chart from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake-dark.svg' README.md || fail "README must load the contribution snake animation from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake.svg' README.md || fail "README must load the light contribution snake animation from main"
 if grep -R -n --exclude-dir=.git --exclude=check-profile.sh 'profile-assets' README.md SETUP.md .github scripts; then

@@ -1,0 +1,148 @@
+name: Update Community Pixel Wall
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pixel-wall
+  cancel-in-progress: false
+
+jobs:
+  paint:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'pixel:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: write
+      contents: write
+      issues: write
+      pull-requests: write
+      statuses: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Reconcile all open pixel paint issues
+        id: paint
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY' > /tmp/applied_issues.txt
+          import json, subprocess, sys
+
+          raw = subprocess.check_output(
+              ["gh", "issue", "list", "--state", "open", "--limit", "100", "--json", "number,title,author"],
+              text=True,
+          )
+          issues = [
+              item for item in json.loads(raw)
+              if (item.get("title") or "").lower().startswith("pixel:")
+          ]
+          issues.sort(key=lambda item: int(item["number"]))
+
+          applied = []
+          for item in issues:
+              num = str(item["number"])
+              title = item["title"]
+              actor = (item.get("author") or {}).get("login") or "visitor"
+              proc = subprocess.run(
+                  ["python3", "scripts/pixel-wall.py", "--apply-title", title, "--actor", actor],
+                  capture_output=True,
+                  text=True,
+              )
+              if proc.returncode != 0:
+                  err = (proc.stderr or proc.stdout).strip()
+                  subprocess.run(
+                      [
+                          "gh", "issue", "comment", num, "--body",
+                          f"Could not apply pixel update: `{err}`. Example title: `pixel:4,2,cyan` (x: 0..11, y: 0..5, colors: cyan, coral, emerald, amber, violet, white, clear).",
+                      ],
+                      check=True,
+                  )
+                  subprocess.run(["gh", "issue", "close", num, "--reason", "not planned"], check=True)
+              else:
+                  applied.append(f"{num}:{actor}")
+
+          for entry in applied:
+              print(entry)
+          PY
+
+          if [[ -s /tmp/applied_issues.txt ]]; then
+            echo "applied=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "applied=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish updated pixel wall via auto-merge PR
+        if: steps.paint.outputs.applied == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git add -- profile-pixel-wall
+          if git diff --cached --quiet; then
+            while IFS=: read -r num _actor; do
+              gh issue comment "$num" --body "Pixel already had that color — no change needed."
+              gh issue close "$num"
+            done < /tmp/applied_issues.txt
+            exit 0
+          fi
+
+          issue_refs="$(awk -F: '{printf "%s#%s", (NR>1?", ":""), $1}' /tmp/applied_issues.txt)"
+          branch="automation/pixel-wall-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git commit -m "chore(pixel-wall): reconcile pixel requests (${issue_refs})"
+          git pull --rebase origin main
+          git push origin "$branch"
+
+          head_sha="$(git rev-parse HEAD)"
+          pr_url="$(gh pr create \
+            --base main \
+            --head "$branch" \
+            --title "chore(pixel-wall): reconcile pixel requests (${issue_refs})" \
+            --body "Reconciles open community pixel wall requests: ${issue_refs}.")"
+
+          gh workflow run ci.yml --ref "$branch"
+
+          run_id=""
+          for _ in $(seq 1 30); do
+            run_id="$(gh run list \
+              --workflow ci.yml \
+              --branch "$branch" \
+              --event workflow_dispatch \
+              --limit 10 \
+              --json databaseId,headSha \
+              --jq "map(select(.headSha == \"$head_sha\"))[0].databaseId // empty")"
+            [[ -n "$run_id" ]] && break
+            sleep 2
+          done
+
+          if [[ -z "$run_id" ]]; then
+            echo "Unable to find validation workflow run for $head_sha." >&2
+            exit 1
+          fi
+
+          gh run watch "$run_id" --exit-status
+          gh api \
+            --method POST \
+            "repos/${GITHUB_REPOSITORY}/statuses/${head_sha}" \
+            -f state=success \
+            -f context="validate / validate" \
+            -f description="Profile validation passed" \
+            -f target_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${run_id}"
+          gh pr merge "$pr_url" --auto --squash --delete-branch
+
+          while IFS=: read -r num _actor; do
+            gh issue comment "$num" --body "Painted! Updated the pixel wall via ${pr_url} — refresh the profile in a few seconds."
+            gh issue close "$num"
+          done < /tmp/applied_issues.txt

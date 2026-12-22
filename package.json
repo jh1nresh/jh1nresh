@@ -1,0 +1,17 @@
+{
+  "name": "jh1nresh",
+  "version": "1.0.0",
+  "description": "Terminal business card for Jerry Chen (@jh1nresh) — Founder of Savvy & Co-founder of JeezLabs",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "jh1nresh": "./bin/card.mjs"
+  },
+  "files": [
+    "bin/card.mjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jh1nresh/jh1nresh.git"
+  }
+}

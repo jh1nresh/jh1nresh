@@ -9,7 +9,7 @@ fail() {
   exit 1
 }
 
-for file in README.md SETUP.md AGENTS.md .github/workflows/metrics.yml scripts/extract-language-donut.py; do
+for file in README.md SETUP.md AGENTS.md .github/workflows/metrics.yml scripts/extract-language-donut.py scripts/generate-crawler-banner.py profile-banner/crawler-dark.svg profile-banner/crawler-light.svg; do
   [[ -f "$file" ]] || fail "missing $file"
 done
 
@@ -29,6 +29,8 @@ grep -Eq 'gh pr merge.*--auto.*--squash' .github/workflows/metrics.yml || fail "
 if grep -Eq 'git push origin HEAD:main' .github/workflows/metrics.yml; then
   fail "3D contribution workflow must not bypass the main pull request rule"
 fi
+grep -Fq 'jh1nresh/jh1nresh/main/profile-banner/crawler-dark.svg' README.md || fail "README must load the dark crawler hero banner from main"
+grep -Fq 'jh1nresh/jh1nresh/main/profile-banner/crawler-light.svg' README.md || fail "README must load the light crawler hero banner from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg' README.md || fail "README must load the dark language distribution chart from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-languages/languages-light.svg' README.md || fail "README must load the light language distribution chart from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake-dark.svg' README.md || fail "README must load the contribution snake animation from main"

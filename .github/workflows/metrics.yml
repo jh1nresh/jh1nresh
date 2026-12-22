@@ -34,14 +34,22 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Generate contribution snake animation
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile-snake/github-contribution-grid-snake.svg
+            profile-snake/github-contribution-grid-snake-dark.svg?palette=github-dark
+
       - name: Publish a changed visualization through a pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          git add -- profile-3d-contrib
+          git add -- profile-3d-contrib profile-snake
           if git diff --cached --quiet; then
-            echo "3D contribution visualization is already current."
+            echo "Contribution visualizations are already current."
             exit 0
           fi
 

@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths-ignore:
       - "profile-3d-contrib/**"
+      - "profile-snake/**"
   workflow_dispatch:
 
 permissions:

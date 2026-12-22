@@ -1,11 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-banner/crawler-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-banner/crawler-light.svg" />
-    <img alt="Jerry Chen — Founder Engineer web crawler header animation" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-banner/crawler-dark.svg" />
-  </picture>
-</p>
-
 ## Hi, I'm Jerry Chen | Founder Engineer 🇹🇼
 
 **Building verifiable agent products across consumer AI, commerce, and onchain settlement.**

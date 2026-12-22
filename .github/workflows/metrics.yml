@@ -40,11 +40,6 @@ jobs:
       - name: Generate terminal telemetry SVGs
         run: python3 scripts/generate-telemetry-card.py
 
-      - name: Refresh Live Shipping Feed in README
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/update-live-feed.py
-
       - name: Generate contribution snake animation
         uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
@@ -58,7 +53,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          git add -- profile-3d-contrib profile-snake profile-languages profile-telemetry README.md
+          git add -- profile-3d-contrib profile-snake profile-languages profile-telemetry
           if git diff --cached --quiet; then
             echo "Contribution visualizations are already current."
             exit 0

@@ -50,30 +50,6 @@ npx github:jh1nresh/jh1nresh
 
 ---
 
-### 📡 Live Shipping Feed
-
-<!-- LIVE-FEED:START -->
-**Latest Savvy Guides (`savvy.jeezlabs.io`)**
-- [IG 收藏餐廳怎麼整理成地圖？保留原始貼文與分店教學](https://savvy.jeezlabs.io/zh-tw/guides/instagram-restaurants-to-map)
-- [Google Maps 收藏清單怎麼匯出、去重與整理？Takeout JSON／KML 教學](https://savvy.jeezlabs.io/zh-tw/guides/import-google-maps-saves)
-- [從收藏地點整理下次想去的清單](https://savvy.jeezlabs.io/zh-tw/guides/plan-from-saved-places)
-
-**Recent Public Repos:** [`SAV-E-landing`](https://github.com/jh1nresh/SAV-E-landing) (2026-12-22) · [`Savvy`](https://github.com/jh1nresh/Savvy) (2026-12-21) · [`jeezlabs`](https://github.com/jh1nresh/jeezlabs) (2026-12-16) · [`kindred-predict`](https://github.com/jh1nresh/kindred-predict) (2026-12-14)
-<!-- LIVE-FEED:END -->
-
----
-
-### 🧭 Operating Loop
-
-```mermaid
-flowchart LR
-  A["Proposal (Model / Social Clue)"] --> B["Deterministic Gate (Tests / Rubric)"]
-  B --> C["User Confirmation"]
-  C --> D["Verified Receipt / Map Stamp"]
-```
-
----
-
 ### 🐍 Contribution Snake
 
 <p align="center">

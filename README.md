@@ -38,6 +38,16 @@ Originally from Taiwan. This is the active continuation of the public work previ
 
 ---
 
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
 ### 🌌 GitHub 3D Contributions
 
 This visualization is refreshed daily by GitHub Actions from the public contribution activity for this profile.

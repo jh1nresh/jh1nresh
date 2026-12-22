@@ -34,9 +34,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Extract language distribution donut SVGs
-        run: python3 scripts/extract-language-donut.py
-
       - name: Generate terminal telemetry SVGs
         run: python3 scripts/generate-telemetry-card.py
 
@@ -53,7 +50,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          git add -- profile-3d-contrib profile-snake profile-languages profile-telemetry
+          git add -- profile-3d-contrib profile-snake profile-telemetry
           if git diff --cached --quiet; then
             echo "Contribution visualizations are already current."
             exit 0

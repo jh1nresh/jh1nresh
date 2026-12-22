@@ -60,40 +60,6 @@ npx github:jh1nresh/jh1nresh
   </picture>
 </p>
 
-### 📊 Language Distribution
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-languages/languages-light.svg" />
-    <img width="420" alt="GitHub language distribution chart" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg" />
-  </picture>
-</p>
-
-### 🎨 Community Pixel Wall
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-pixel-wall/wall-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-pixel-wall/wall-light.svg" />
-    <img alt="Community 12x6 pixel wall" src="https://raw.githubusercontent.com/jh1nresh/jh1nresh/main/profile-pixel-wall/wall-dark.svg" />
-  </picture>
-</p>
-
-<details>
-<summary>Click to paint a pixel (opens a pre-filled GitHub Issue — auto-updates in ~15s)</summary>
-
-Pick a color below, edit `x,y` (`x`: `0..11`, `y`: `0..5`) in the Issue title if you want a different cell, and click **Submit new issue**:
-
-- [Paint `cyan` at (4, 2)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:4,2,cyan&body=Click+Submit+to+paint+this+pixel+cyan.)
-- [Paint `coral` at (8, 3)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:8,3,coral&body=Click+Submit+to+paint+this+pixel+coral.)
-- [Paint `emerald` at (6, 4)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:6,4,emerald&body=Click+Submit+to+paint+this+pixel+emerald.)
-- [Paint `amber` at (3, 3)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:3,3,amber&body=Click+Submit+to+paint+this+pixel+amber.)
-- [Paint `violet` at (11, 2)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:11,2,violet&body=Click+Submit+to+paint+this+pixel+violet.)
-- [Clear a pixel (`pixel:4,2,clear`)](https://github.com/jh1nresh/jh1nresh/issues/new?title=pixel:4,2,clear&body=Click+Submit+to+clear+this+pixel.)
-
-</details>
-
 ---
 
 Built by [jh1nresh](https://github.com/jh1nresh)

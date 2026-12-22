@@ -9,7 +9,7 @@ fail() {
   exit 1
 }
 
-for file in README.md SETUP.md AGENTS.md package.json bin/card.mjs .github/workflows/metrics.yml .github/workflows/pixel-wall.yml scripts/extract-language-donut.py scripts/generate-telemetry-card.py scripts/pixel-wall.py profile-pixel-wall/wall-state.json; do
+for file in README.md SETUP.md AGENTS.md package.json bin/card.mjs .github/workflows/metrics.yml scripts/generate-telemetry-card.py; do
   [[ -f "$file" ]] || fail "missing $file"
 done
 
@@ -19,7 +19,7 @@ fi
 
 grep -Eq 'cron: "17 3 \* \* \*"' .github/workflows/metrics.yml || fail "3D contribution workflow must run once daily away from the top-of-hour load spike"
 grep -Eq 'USERNAME: \$\{\{ github\.repository_owner \}\}' .github/workflows/metrics.yml || fail "3D contribution workflow must use the current repository owner"
-grep -Eq 'git add -- profile-3d-contrib profile-snake profile-languages profile-telemetry' .github/workflows/metrics.yml || fail "metrics workflow must stage only its generated outputs"
+grep -Eq 'git add -- profile-3d-contrib profile-snake profile-telemetry' .github/workflows/metrics.yml || fail "metrics workflow must stage only its generated outputs"
 grep -Eq '^[[:space:]]+ref: main$' .github/workflows/metrics.yml || fail "3D contribution workflow must check out main"
 grep -Eq 'git pull --rebase origin main' .github/workflows/metrics.yml || fail "3D contribution workflow must rebase onto main"
 grep -Eq 'gh pr create.*' .github/workflows/metrics.yml || fail "3D contribution workflow must publish generated assets through a pull request"
@@ -31,10 +31,6 @@ if grep -Eq 'git push origin HEAD:main' .github/workflows/metrics.yml; then
 fi
 grep -Fq 'jh1nresh/jh1nresh/main/profile-telemetry/telemetry-dark.svg' README.md || fail "README must load the dark telemetry card from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-telemetry/telemetry-light.svg' README.md || fail "README must load the light telemetry card from main"
-grep -Fq 'jh1nresh/jh1nresh/main/profile-pixel-wall/wall-dark.svg' README.md || fail "README must load the dark pixel wall from main"
-grep -Fq 'jh1nresh/jh1nresh/main/profile-pixel-wall/wall-light.svg' README.md || fail "README must load the light pixel wall from main"
-grep -Fq 'jh1nresh/jh1nresh/main/profile-languages/languages-dark.svg' README.md || fail "README must load the dark language distribution chart from main"
-grep -Fq 'jh1nresh/jh1nresh/main/profile-languages/languages-light.svg' README.md || fail "README must load the light language distribution chart from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake-dark.svg' README.md || fail "README must load the contribution snake animation from main"
 grep -Fq 'jh1nresh/jh1nresh/main/profile-snake/github-contribution-grid-snake.svg' README.md || fail "README must load the light contribution snake animation from main"
 if grep -R -n --exclude-dir=.git --exclude=check-profile.sh 'profile-assets' README.md SETUP.md .github scripts; then

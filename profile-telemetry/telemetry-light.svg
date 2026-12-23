@@ -12,7 +12,7 @@
 
   <line x1="254" y1="48" x2="254" y2="112" stroke="#d0d7de" stroke-width="1"/>
   <text x="274" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">12M CONTRIBUTIONS</text>
-  <text x="274" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#1f2328">4783</text>
+  <text x="274" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#1f2328">4788</text>
   <text x="274" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">across 35 indexed repos</text>
 
   <line x1="510" y1="48" x2="510" y2="112" stroke="#d0d7de" stroke-width="1"/>
@@ -20,11 +20,11 @@
   <text x="530" y="85" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328">Proof-Gated</text>
   <text x="530" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">tests &amp; receipts first</text>
 
-  <rect x="24.0" y="128" width="300.7" height="8" rx="4" fill="#3178c6"/>
-  <rect x="327.7" y="128" width="231.1" height="8" rx="4" fill="#F05138"/>
-  <rect x="561.7" y="128" width="75.1" height="8" rx="4" fill="#e34c26"/>
-  <rect x="639.8" y="128" width="73.4" height="8" rx="4" fill="#3572A5"/>
-  <rect x="716.2" y="128" width="16.5" height="8" rx="4" fill="#f1e05a"/>
+  <rect x="24.0" y="128" width="300.2" height="8" rx="4" fill="#3178c6"/>
+  <rect x="327.2" y="128" width="230.7" height="8" rx="4" fill="#F05138"/>
+  <rect x="561.0" y="128" width="76.0" height="8" rx="4" fill="#e34c26"/>
+  <rect x="640.0" y="128" width="73.3" height="8" rx="4" fill="#3572A5"/>
+  <rect x="716.2" y="128" width="16.4" height="8" rx="4" fill="#f1e05a"/>
   <rect x="735.7" y="128" width="4.0" height="8" rx="4" fill="#444444"/>
   <text x="24" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">TypeScript 43% · Swift 33% · HTML 11% · Python 11%</text>
 </svg>

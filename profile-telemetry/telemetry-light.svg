@@ -12,7 +12,7 @@
 
   <line x1="254" y1="48" x2="254" y2="112" stroke="#d0d7de" stroke-width="1"/>
   <text x="274" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">12M CONTRIBUTIONS</text>
-  <text x="274" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#1f2328">4936</text>
+  <text x="274" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#1f2328">4959</text>
   <text x="274" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">across 35 indexed repos</text>
 
   <line x1="510" y1="48" x2="510" y2="112" stroke="#d0d7de" stroke-width="1"/>
@@ -20,11 +20,11 @@
   <text x="530" y="85" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328">Proof-Gated</text>
   <text x="530" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">tests &amp; receipts first</text>
 
-  <rect x="24.0" y="128" width="286.4" height="8" rx="4" fill="#3178c6"/>
-  <rect x="313.4" y="128" width="246.9" height="8" rx="4" fill="#F05138"/>
-  <rect x="563.4" y="128" width="88.2" height="8" rx="4" fill="#f1e05a"/>
-  <rect x="654.6" y="128" width="69.9" height="8" rx="4" fill="#3572A5"/>
-  <rect x="727.4" y="128" width="8.0" height="8" rx="4" fill="#e34c26"/>
-  <rect x="738.4" y="128" width="4.0" height="8" rx="4" fill="#444444"/>
-  <text x="24" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">TypeScript 41% · Swift 35% · JavaScript 13% · Python 10%</text>
+  <rect x="24.0" y="128" width="285.4" height="8" rx="4" fill="#3178c6"/>
+  <rect x="312.4" y="128" width="247.6" height="8" rx="4" fill="#F05138"/>
+  <rect x="563.0" y="128" width="88.8" height="8" rx="4" fill="#f1e05a"/>
+  <rect x="654.8" y="128" width="69.6" height="8" rx="4" fill="#3572A5"/>
+  <rect x="727.5" y="128" width="8.0" height="8" rx="4" fill="#e34c26"/>
+  <rect x="738.5" y="128" width="4.0" height="8" rx="4" fill="#444444"/>
+  <text x="24" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">TypeScript 41% · Swift 36% · JavaScript 13% · Python 10%</text>
 </svg>

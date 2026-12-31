@@ -12,7 +12,7 @@
 
   <line x1="254" y1="48" x2="254" y2="112" stroke="#d0d7de" stroke-width="1"/>
   <text x="274" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">12M CONTRIBUTIONS</text>
-  <text x="274" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#1f2328">5005</text>
+  <text x="274" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#1f2328">5011</text>
   <text x="274" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">across 36 indexed repos</text>
 
   <line x1="510" y1="48" x2="510" y2="112" stroke="#d0d7de" stroke-width="1"/>
@@ -20,10 +20,10 @@
   <text x="530" y="85" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328">Proof-Gated</text>
   <text x="530" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">tests &amp; receipts first</text>
 
-  <rect x="24.0" y="128" width="278.6" height="8" rx="4" fill="#3178c6"/>
-  <rect x="305.6" y="128" width="243.7" height="8" rx="4" fill="#F05138"/>
-  <rect x="552.3" y="128" width="90.5" height="8" rx="4" fill="#f1e05a"/>
-  <rect x="645.8" y="128" width="68.9" height="8" rx="4" fill="#3572A5"/>
+  <rect x="24.0" y="128" width="278.2" height="8" rx="4" fill="#3178c6"/>
+  <rect x="305.2" y="128" width="243.6" height="8" rx="4" fill="#F05138"/>
+  <rect x="551.9" y="128" width="91.1" height="8" rx="4" fill="#f1e05a"/>
+  <rect x="645.9" y="128" width="68.8" height="8" rx="4" fill="#3572A5"/>
   <rect x="717.8" y="128" width="14.9" height="8" rx="4" fill="#e34c26"/>
   <rect x="735.7" y="128" width="4.0" height="8" rx="4" fill="#444444"/>
   <text x="24" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">TypeScript 40% · Swift 35% · JavaScript 13% · Python 10%</text>
